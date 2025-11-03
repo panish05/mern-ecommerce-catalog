@@ -1,0 +1,263 @@
+body {
+  font-family: sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+.App {
+  text-align: center;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  align-items: stretch;
+  margin-top: 20px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  width: 250px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  transition: transform 0.2s;
+
+  text-decoration: none;
+  color: inherit;
+}
+
+.card-content {
+  flex-grow: 1;
+}
+
+.card-price {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: auto;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card h2 {
+  font-size: 1.2rem;
+  margin-top: 0;
+  color: #333;
+}
+
+.product-card p {
+  color: #666;
+}
+
+.product-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  height: 100%;
+}
+
+.product-detail-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.product-detail-content .price {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.product-detail-content .description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.product-detail-content .specs,
+.product-detail-content .rating {
+  margin-top: 20px;
+}
+
+.search-form {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.search-input {
+  width: 300px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.search-button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #333;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.auth-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auto-form input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.auto-form button {
+  padding: 10px;
+  border: none;
+  background-color: #333;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 10px 40px;
+  color: white;
+  border-radius: 10px;
+}
+.nav-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.nav-button {
+  background: none;
+  border: 1px solid white;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* A container to hold both the card link and the button */
+.product-card-container {
+  display: flex;
+  flex-direction: column;
+  width: 250px; /* Match the card width */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  background-color: white;
+}
+
+/* Make the main card link grow to fill space */
+.product-card {
+ flex-grow: 1; 
+}
+
+.wishlist-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: #f4f4f4;
+  cursor: pointer;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  border-top: 1px solid #ddd;
+}
+
+.wishlist-btn:hover {
+  background-color: #e2e2e2;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.wishlist-remove-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: #fceeee; /* A light red to indicate removal */
+  color: #c94c4c;
+  font-weight: bold;
+  cursor: pointer;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  border-top: 1px solid #ddd;
+}
+
+.wishlist-remove-btn:hover {
+  background-color: #f7d7d7;
+}
+
+.profile-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.profile-details p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.nav-profile-icon {
+  color: white;
+  font-size: 1.5rem; /* Makes the icon a bit bigger */
+  display: flex; /* Helps with alignment */
+  align-items: center;
+}
+
+.nav-profile-icon:hover {
+  color: #ddd; /* Adds a slight hover effect */
+}
